@@ -1,0 +1,34 @@
+# Convolutional Neural Network for Chest X-Ray Classification
+
+## Overview
+
+The project in this repository trains, validates, and evaluates a convolutional neural network (CNN) for the binary classification of chest x-ray images into normal and pneumonia categories.
+
+## Requirements
+
+The project was developed using Python notebook in Google Colab.
+
+Most of the needed libraries are preinstalled within Google Colab, but the medmnist library needs to be installed. The first cell in Bioinformatics_Deep_Learning.ipynb can be executed to run the installation.
+
+All needed datasets are from the PneumoniaMNIST dataset from the medmnist library. The datasets are automatically imported by executing the code.
+
+Recommended runtime: T4 GPU
+
+## CNN Architecture
+
+The CNN architecture follows this general structure:
+
+Input layer: 28 × 28 grayscale image.
+First convolutional block: 32 filters.
+Second convolutional block: 64 filters.
+Third convolutional block: 128 filters.
+Flatten layer.
+Fully connected layer: 256 neurons.
+Dropout layer.
+Output layer: One sigmoid neuron.
+
+The model uses the Adam optimizer and binary cross-entropy loss function.
+
+## Getting Started
+
+To run the Python notebook, open Google Colab and use the upload from GitHub feature. Alternatively, download the Python notebook from this repository and upload it directly to Google Colab.
